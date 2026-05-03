@@ -1,0 +1,21 @@
+{
+  "phpExtensions": [
+    "ctype",
+    "curl",
+    "dom",
+    "fileinfo",
+    "filter",
+    "gd",
+    "hash",
+    "mbstring",
+    "openssl",
+    "pcre",
+    "pdo",
+    "pdo_pgsql",
+    "pgsql",
+    "session",
+    "tokenizer",
+    "xml",
+    "zip"
+  ]
+}
